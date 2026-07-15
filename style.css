@@ -1,0 +1,45 @@
+body {
+  background-color: #eef2fb;
+}
+
+.logo-check {
+  width: 24px;
+  height: 24px;
+  background: #22c55e;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: white;
+}
+
+.text-purple {
+  color: #7c3aed !important;
+}
+
+/* Kartu tugas */
+.task-card {
+  transition: opacity 0.2s;
+}
+.task-card.selesai {
+  opacity: 0.65;
+}
+.task-card.selesai .judul-tugas {
+  text-decoration: line-through;
+}
+
+.tenggat-terlambat {
+  color: #dc2626 !important;
+  font-weight: 600;
+}
+
+.filter-btn.active {
+  font-weight: 600;
+}
+
+.empty-state {
+  padding: 60px 20px;
+  text-align: center;
+  color: #9ca3af;
+}
